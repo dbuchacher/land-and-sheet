@@ -1,0 +1,254 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<title>sheet: 3 9 27 81</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex"><style>@font-face{font-family:"Noto Sans Phoenician";src:local("Noto Sans Phoenician"),url(fonts/phoenician.woff2) format("woff2");font-display:swap}@font-face{font-family:"Noto Sans Hebrew";src:local("Noto Sans Hebrew"),url(fonts/hebrew.woff2) format("woff2");font-display:swap}@font-face{font-family:"Noto Sans Symbols 2";src:local("Noto Sans Symbols 2"),url(fonts/symbols.woff2) format("woff2");font-display:swap}@font-face{font-family:"Noto Sans CJK TC";src:local("Noto Sans CJK TC"),url(fonts/han.woff2) format("woff2");font-display:swap}</style>
+<style>
+  :root { --bg:#050507; --ink:#DDDAEC; --dim:#8E86AC; --faint:#2A2440; --pick:#6E56AF; --soft:#120E1D; --one:#E8D44D; --two:#5FCB7B; --three:#FF9A6E; }
+  * { box-sizing:border-box }
+  html, body { margin:0; background:var(--bg); color:var(--ink) }
+  body { font:15px/1.5 "ComicCodeLigatures Nerd Font", "ComicCode Nerd Font", ui-monospace, "DejaVu Sans Mono", monospace; font-variant-ligatures:none; padding:18px 24px 60px }
+  .paleo { font-family:"Noto Sans Phoenician", "Segoe UI Historic", sans-serif } .heb { font-family:"Noto Sans Hebrew", "DejaVu Sans", sans-serif } .han { font-family:"Noto Sans Symbols 2", "Noto Sans CJK TC", "Noto Sans CJK SC", "Noto Sans CJK HK", "DejaVu Sans", sans-serif }
+  .s1 { color:var(--one) } .s2 { color:var(--two) } .s3 { color:var(--three) } .d { color:var(--dim) } .same { opacity:.38 }
+  button { font:inherit; color:var(--ink); background:none; border:1px solid transparent; border-radius:6px; padding:2px 8px; cursor:pointer; text-align:left }
+  button:hover { background:var(--soft); border-color:var(--faint) } button[aria-pressed=true] { background:#251C40; border-color:var(--pick) }
+  button:focus-visible, canvas:focus-visible, select:focus-visible { outline:2px solid var(--pick); outline-offset:1px }
+  #sizes { display:flex; flex-wrap:wrap; gap:8px; margin-bottom:16px } #sizes button { padding:6px 16px; font-size:17px } #sizes .d { font-size:14px; margin-left:8px }
+  #main { display:grid; grid-template-columns:310px minmax(420px,1fr) minmax(560px,1.12fr); gap:26px; align-items:start }
+  @media (max-width:1350px) { #main { grid-template-columns:330px 1fr } #right { grid-column:1/-1 } } @media (max-width:820px) { #main { grid-template-columns:1fr } }
+  h2 { font:inherit; color:var(--dim); margin:0 0 6px; display:flex; justify-content:space-between }
+  #left section { margin-bottom:26px } #places button { display:flex; width:100%; gap:14px } #places .n { margin-left:auto }
+  #ways table { border-collapse:collapse; width:100% } #ways th { font-weight:normal; color:var(--dim); text-align:right; padding:2px 6px; white-space:nowrap } #ways th:first-child { text-align:left } #ways td { text-align:right; padding:1px } #ways td button { width:100%; text-align:right; padding:2px 6px } #ways th.over { text-align:right; font-size:13px }
+  button:disabled { cursor:default; background:none; border-color:transparent }
+  .long { max-width:120ch; margin:6px 0 12px } .fam { border-collapse:collapse; margin:0 0 12px } .fam td, .fam th { padding:2px 26px 2px 0; text-align:left; font-weight:normal; white-space:nowrap } .fam th { color:var(--dim) }
+  .note { color:var(--dim); font-size:13px; margin:8px 0 0 }
+  #mid { position:sticky; top:12px } canvas { width:100%; height:min(74vh,820px); display:block; cursor:grab; touch-action:none } canvas.on { cursor:pointer }
+  #view { display:flex; flex-wrap:wrap; gap:8px; align-items:center; margin-top:8px } select { font:inherit; color:var(--ink); background:var(--soft); border:1px solid var(--faint); border-radius:6px; padding:3px 6px }
+  #card { border:1px solid var(--faint); border-radius:10px; padding:14px 18px; margin-bottom:20px; display:grid; grid-template-columns:150px minmax(0,1fr); gap:22px; overflow:hidden }
+  #card .big { font-size:84px; line-height:98px; height:98px; text-align:center } #card .big { display:flex; justify-content:center; align-items:center; gap:14px } #card .big .heb { font-size:46px; color:var(--dim) } #card .big.few { font-size:34px } #card .name { text-align:center; font-size:17px; line-height:26px; height:26px; white-space:nowrap } #card > div > svg { display:block; width:140px; margin:10px auto 0 }
+  #card dl { display:grid; grid-template-columns:118px minmax(0,1fr) 118px minmax(0,1fr); gap:0 14px; margin:0; align-content:start; grid-auto-rows:24px } #card dt, #card dd { line-height:24px; height:24px; white-space:nowrap; overflow:hidden; text-overflow:ellipsis } #card dt { color:var(--dim) } #card dd { margin:0 }
+  #card dt.wide { grid-column:1 } #card dd.wide { grid-column:2/-1 }
+  .g { display:inline-block; width:1.75em; text-align:center } #list td .g:first-child { margin-left:-.3em } .stack { display:inline-block; vertical-align:middle; margin-top:-3px } .zh { margin:0 8px } .one { display:inline-block; margin-right:12px }
+  .nohan .zh { display:inline-block; width:8px; margin:0; overflow:hidden; visibility:hidden }
+  @media (max-width:700px) { #card { grid-template-columns:1fr } #card dl { grid-template-columns:118px minmax(0,1fr) } }
+  #cols { display:flex; flex-wrap:wrap; gap:2px 4px; margin:0 0 10px; font-size:13px } #cols button { padding:1px 7px }
+  #head { display:flex; gap:16px; align-items:baseline; margin-bottom:6px } #head button { margin-left:auto; color:var(--dim) }
+  #list { max-height:52vh; overflow:auto; position:relative; scrollbar-gutter:stable } #list table { border-collapse:collapse } #list th { position:sticky; top:0; background:var(--bg); color:var(--dim); font-weight:normal; text-align:left; padding:2px 20px 4px 0; white-space:pre } #list td { padding:0 20px 0 0; white-space:pre; line-height:26px; height:27px }
+  #list tr { cursor:pointer } #list tbody tr:hover, #list tr.on { background:var(--soft) } #list tr.at { background:#251C40 }
+  #books { margin-top:36px; border-top:1px solid var(--faint); padding-top:18px } #books pre { font:inherit; margin:0 0 20px; white-space:pre-wrap } #books .on { color:#fff } #books span { color:var(--dim) } #books dl { display:grid; grid-template-columns:max-content minmax(0,120ch); gap:3px 26px; margin:0 0 20px } #books dd { margin:0; color:var(--dim) }
+</style>
+<div id="sizes" role="group" aria-label="how many signs"></div>
+<div id="main">
+  <div id="left"><section id="places"></section><section id="ways"></section></div>
+  <div id="mid"><canvas id="pic" tabindex="0" aria-label="the drawing. every place on it is also in the list"></canvas><div id="view"></div></div>
+  <div id="right"><div id="card"></div><div id="head"></div><div id="cols" role="group" aria-label="columns"></div><div id="list"></div></div>
+</div>
+<div id="books"></div>
+
+<script id="rules">
+// ---- the rules and the names. nothing in here touches the page
+const all = n => n ? all(n - 1).flatMap(p => [1, 2, 3].map(s => [...p, s])) : [[]];                 // every place with n signs, in their order
+const left = p => p.filter(s => s != 2).length;                                                    // how many of its signs are at an end. a 2 is open, it runs from 1 to 3
+const value = p => p.reduce((v, s) => 3 * v + s - 1, 0);                                           // the same as a number that begins at 0
+const key = p => p.join("");
+const corners = p => p.reduce((c, s) => s == 2 ? c.flatMap(x => [[...x, 1], [...x, 3]]) : c.map(x => [...x, s]), [[]]);
+const change = (a, b) => { let m = 0, o = 0; a.forEach((s, i) => { const d = Math.abs(s - b[i]); m += d > 0; o += d == 2 }); return "" + m + o };   // how many signs change, and how many of those go all the way over
+const close = (a, b) => b.map(s => a[s - 1]);                                                      // a letter gets a vowel, or a letter
+const PARTS = { 1: ["the whole", "ends"], 2: ["the whole", "sides", "corners"], 3: ["the whole", "faces", "edges", "corners"], 4: ["the whole", "cubes", "squares", "edges", "corners"] };
+const SIZE = { 1: ["line", ""], 2: ["square", ""], 3: ["cube", "the letters"], 4: ["tesseract", "every letter with every vowel"] };
+const one = w => w == "the whole" ? w : w.replace(/s$/, "");
+const NAME = "alef bet gimel dalet he vav zayin het tet yod kaf lamed mem nun samekh ayin pe tsade qof resh shin tav kaf* mem* nun* pe* tsade*".split(" ");
+const HEB = [..."אבגדהוזחטיכלמנסעפצקרשתךםןףץ"], END = { 22: 10, 23: 12, 24: 13, 25: 16, 26: 17 }, OLD = i => String.fromCodePoint(0x10900 + (END[i] ?? i));
+const SPELL = "אלף בית גימל דלת הא ויו זין חית טית יוד כף למד מם נון סמך עין פא צדי קוף ריש שין תיו".split(" ");
+const GREEK = "α alpha 1;β beta 2;γ gamma 3;δ delta 4;ε epsilon 5;ϝ digamma 6;ζ zeta 7;η eta 8;θ theta 9;ι iota 10;κ kappa 20;λ lambda 30;μ mu 40;ν nu 50;ξ xi 60;ο omicron 70;π pi 80;ϻ san, lost early;ϟ qoppa 90;ρ rho 100;σ sigma 200;τ tau 300;;;;;".split(";");   // what became of it there, and its number there
+const ENGLISH = "A,B,C G,D,E,F U V W Y,Z,H,gone,I J,K,L,M,N,X ?,O,P,gone,Q,R,S,T,,,,,".split(",");
+const SHOWED = "ox,house,throwing stick,door,man calling,hook,weapon ?,fence,wheel ?,arm,palm of a hand,crook,water,snake,pillar ?,eye,mouth,?,?,head,tooth or bow ?,mark,,,,,".split(",");
+const BOOK = "mother: breath,double,double,double,simple: ram,simple: ox,simple: twins,simple: crab,simple: lion,simple: virgin,double,simple: scales,mother: water,simple: scorpion,simple: bow,simple: goat,double,simple: bucket,simple: fishes,double,mother: fire,double,,,,,".split(",");
+const MOON = "aries, the head;aries, the back;the pleiades;aldebaran;orion's head;orion;castor and pollux;cancer;hydra's head;regulus;leo's back;leo's tail;corvus;spica;virgo;libra;scorpius, the head;antares;scorpius, the tail;sagittarius, the bow;sagittarius;capricorn;aquarius;aquarius;aquarius;pegasus;pegasus, andromeda".split(";");
+const SUN = "Centre,Full circle,Mired,Barrier,Keeping small,Contrariety,Ascent,Opposition,Branching out,Bent,Divergence,Youthfulness,Increase,Penetration,Reach,Contact,Holding back,Waiting,Following,Advance,Release,Resistance,Ease,Joy,Contention,Endeavour,Duties,Change,Decisiveness,Bold resolution,Packing,Legion,Closeness,Kinship,Gathering,Strength,Purity,Fullness,Residence,Law,Response,Going to meet,Encounters,Stove,Greatness,Enlargement,Pattern,Ritual,Flight,Vastness,Constancy,Measure,Eternity,Unity,Diminishment,Closed mouth,Guardedness,Gathering in,Massing,Accumulation,Embellishment,Doubt,Watch,Sinking,Inner,Departure,Darkening,Dimming,Exhaustion,Severance,Stoppage,Hardness,Completion,Closure,Failure,Aggravation,Compliance,On the verge,Difficulties,Labouring,Fostering".split(",");
+const HAN = [..."中周礥閑少戾上干狩羨差童增銳達交耎傒從進釋格夷樂爭務事更斷毅裝衆密親斂彊睟盛居法應迎遇竈大廓文禮逃唐常度永昆減唫守翕聚積飾疑視沈內去晦瞢窮割止堅成闕失劇馴將難勤養"];
+const WORD = { 1: "in", 2: "here", 3: "out", 13: "noun", 12: "the", 11: "adjective", 23: "he, this", 22: "I", 21: "adverb", 33: "in, from, to", 32: "and", 31: "verb" };
+const JUNE = { 3: "sky", 2: "hub", 1: "earth", 22: "hub", 32: "sky", 12: "earth", 23: "here", 21: "there", 33: "come", 31: "stay", 13: "go", 11: "dead" };
+const JWAY = { "32-12": "cosmos", "23-21": "spread", "33-31": "sky arc", "13-11": "earth arc", "33-13": "near column", "31-11": "far column", "33-11": "main diagonal", "31-13": "anti diagonal", "3-1": "cosmos" };
+const JSTEP = [["rising", "settling", "coming up again", "going down"], ["approaching", "retreating", "returning", "departing"]];                      // 2 to 3, 3 to 2, 1 to 2, 2 to 1
+const GEM = Object.fromEntries(HEB.map((h, i) => [h, i > 21 ? [20, 40, 50, 80, 90][i - 22] : (i % 9 + 1) * 10 ** Math.floor(i / 9)]));
+const adds = w => [...w].reduce((v, h) => v + GEM[h], 0);
+const letter = p => p.length > 2 ? value(p.slice(0, 3)) : -1, vowel = p => p.length == 4 ? " " + "aiu"[p[3] - 1] : "";
+const plain = l => { const t = l.filter(([v]) => v != 2).map(([v, u]) => [v == 1 ? "−" : "+", u || "1"]); return t.length ? t.map(([s, u], i) => i ? ` ${s} ${u}` : (s == "−" ? "−" : "") + u).join("") : "0" };
+// one family of matter on the 16 corners of the tesseract, as the books on so(10) write it (baez and huerta 2009, table 4): four times yes or no. + is yes. the letter: is it red, green, blue? the vowel: is it up?
+const COLOUR = ["red", "green", "blue"];
+function particle(p) {
+  if (p.length != 4 || p.includes(2)) return null; const yes = p.slice(0, 3).filter(s => s == 3).length, up = p[3] == 3, third = 3 * up - yes;
+  const [name, sym] = [[["anti neutrino", "ν\u0304"], ["positron", "e⁺"]], [["down quark", "d"], ["up quark", "u"]], [["anti up quark", "u\u0304"], ["anti down quark", "d\u0304"]], [["electron", "e⁻"], ["neutrino", "ν"]]][yes][+up];
+  const colour = yes == 1 ? COLOUR[p.indexOf(3)] : yes == 2 ? "anti " + COLOUR[p.indexOf(1)] : ""; return { name, sym, colour, third };
+}
+const charge = t => !t ? "0" : (t < 0 ? "−" : "+") + (t % 3 ? Math.abs(t) + "/3" : Math.abs(t) / 3);
+const both = p => [1, 3].map(v => particle([...p, v]));
+const BAR = { 1: [[0, 1]], 2: [[0, .42], [.58, 1]], 3: [[0, .26], [.37, .63], [.74, 1]] }, TINT = ["one", "two", "three"];                        // the chinese line: whole, with one gap, with two
+const stack = (p, w = 26, bar = 2.6, gap = 2.8) => `<svg class="stack" width="${w}" height="${(p.length * (bar + gap) - gap).toFixed(1)}">` + p.map((s, i) => BAR[s].map(([a, b]) => `<rect x="${(a * w).toFixed(1)}" y="${(i * (bar + gap)).toFixed(1)}" width="${((b - a) * w).toFixed(1)}" height="${bar}" fill="var(--${TINT[s - 1]})"/>`).join("")).join("") + "</svg>";
+// every way to write it. text(p) is what gets copied, show(p) how it looks here. a new one is one more line
+const WRITE = [
+  { id: "hebrew", text: p => p.length > 2 ? NAME[letter(p)] + vowel(p) : "", show: p => p.length > 2 ? `<bdi class="paleo g">${OLD(letter(p))}</bdi><bdi class="heb g">${HEB[letter(p)]}${p[3] ? ["\u05B7", "\u05B4", "\u05BB"][p[3] - 1] : ""}</bdi><span class="d">${NAME[letter(p)]}</span>${p[3] ? `<span class="s${p[3]}">${vowel(p)}</span>` : ""}` : "" },
+  { id: "greek", text: p => p.length > 2 ? GREEK[letter(p)] : "" },
+  { id: "english", text: p => p.length > 2 ? ENGLISH[letter(p)] : "" },
+  { id: "gematria", text: p => p.length > 2 ? "" + (letter(p) % 9 + 1) * 10 ** Math.floor(letter(p) / 9) : "" },
+  { id: "its name", text: p => p.length == 3 && letter(p) < 22 ? SPELL[letter(p)] + " " + adds(SPELL[letter(p)]) : "", show: p => p.length == 3 && letter(p) < 22 ? `<bdi class="heb">${SPELL[letter(p)]}</bdi> ${adds(SPELL[letter(p)])}` : "" },
+  { id: "showed", text: p => p.length > 2 ? SHOWED[letter(p)] : "" },
+  { id: "word", text: p => p.length < 3 ? WORD[key(p)] : "" },
+  { id: "june", text: p => p.length < 3 ? JUNE[key(p)] : "" },
+  { id: "geometry", text: p => one(PARTS[p.length][left(p)]) },
+  { id: "math", text: p => "(" + p.map(s => "−0+"[s - 1]).join(",") + ")", show: (p, q) => `<span class="d">(</span>` + p.map((s, i) => `<span class="s${s}${q && q[i] == s ? " same" : ""}">${"−0+"[s - 1]}</span>`).join(`<span class="d">,</span>`) + `<span class="d">)</span>` },
+  { id: "particle", text: p => { if (p.includes(2) || p.length < 3) return ""; if (p.length == 3) return both(p).map(q => q.name).join(" / ") + (both(p)[0].colour ? ", " + both(p)[0].colour : ""); const q = particle(p); return q.name + (q.colour ? ", " + q.colour : "") } },
+  { id: "charge", text: p => p.length == 4 && !p.includes(2) ? charge(particle(p).third) : "" },
+  { id: "ℝ ℂ ℍ", text: p => plain(p.length == 1 ? [[p[0]]] : p.length == 2 ? [[p[0]], [p[1], "i"]] : [...(p[3] ? [[p[3]]] : []), [p[0], "i"], [p[1], "j"], [p[2], "k"]]) },
+  { id: "base 10", text: p => "" + (value(p) + 1) },
+  { id: "base 2", text: p => (value(p) + 1).toString(2) },
+  { id: "chinese", text: p => p.length == 4 ? SUN[value(p)] : p.map(s => "⚊⚋𝌀".match(/./gu)[s - 1]).join(""), show: (p, q, big) => (big ? stack(p, 34, 3, 3) : stack(p)) + (p.length == 4 ? `<span class="zh han">${HAN[value(p)]}</span><span class="d">${SUN[value(p)]}</span>` : "") },
+  { id: "yetzirah", text: p => p.length == 3 ? BOOK[letter(p)] : "" },
+  { id: "moon house", text: p => p.length == 3 ? MOON[letter(p)] : "" },
+];
+function june(a, b) {                                                                              // the names of the ways
+  const h = JWAY[key(a) + "-" + key(b)] || JWAY[key(b) + "-" + key(a)]; if (h) return h; if (a.length > 2 || change(a, b) != "10") return "";
+  const i = a.findIndex((s, k) => s != b[k]), t = JSTEP[a.length == 1 ? 0 : i], up = Math.max(a[i], b[i]) == 3; return up ? t[0] + " / " + t[1] : t[2] + " / " + t[3];
+}
+const made = c => all(3).flatMap(a => all(3).filter(b => key(close(a, b)) == key(c)).map(b => [a, b]));   // the two letters in a row that close to this one
+const ways = n => { const A = all(n), W = {}; A.forEach((a, i) => A.slice(i + 1).forEach(b => (W[change(a, b)] ??= []).push([a, b]))); return W };
+</script>
+
+<script>
+// ---- the page
+const $ = s => document.querySelector(s), ALL = {}, WAYS = {}, text = (w, p) => w.text(p) || "", show = (w, p, q) => (w.show && w.show(p, q)) || text(w, p), by = id => WRITE.find(w => w.id == id);
+const S = { n: 3, sel: "all", at: "111", way: null, only: false, flat: false, lab: "hebrew", cols: "hebrew,english,gematria,geometry,math,base 10,base 2,chinese,word,june".split(","), turn: false };
+const V = { yaw: -.52, pitch: .36, fold: 0, mix: 0, hot: null, hotway: null, drag: null };
+try { const h = new URLSearchParams(decodeURIComponent(location.hash.slice(1))); const now = h.get("v") == 2; for (const k of ["sel", "at"]) if (h.has(k)) S[k] = h.get(k) || null; if (now && h.has("lab")) S.lab = h.get("lab"); if (h.has("n")) S.n = Math.min(4, Math.max(1, +h.get("n") || 3)); if (now && h.has("cols")) S.cols = h.get("cols").split(","); if (h.has("flat")) S.flat = h.get("flat") == 1; if (h.has("only")) S.only = h.get("only") == 1; if (h.has("fold")) V.fold = +h.get("fold") || 0 } catch (e) { }
+V.mix = S.flat ? 1 : 0; if (S.at && (S.at.length != S.n || /[^123]/.test(S.at))) S.at = null; if (!by(S.lab)) S.lab = "hebrew";
+const of = k => k ? [...k].map(Number) : null, places = () => ALL[S.n] ??= all(S.n), moves = () => WAYS[S.n] ??= ways(S.n), at = () => of(S.at);
+const touching = (l, p) => l.filter(([a, b]) => key(a) == key(p) || key(b) == key(p)).map(([a, b]) => key(a) == key(p) ? [a, b] : [b, a]);
+const waysNow = k => { const l = moves()[k] || []; return S.only && S.at ? touching(l, at()) : l };
+const items = () => S.sel == "all" ? places() : S.sel[0] == "p" ? places().filter(p => left(p) == +S.sel[1]) : S.sel == "made" ? (S.at && S.n == 3 ? made(at()) : []) : waysNow(S.sel.slice(1));
+const pairs = () => S.sel[0] == "w" || S.sel == "made";
+function keep() { try { history.replaceState(null, "", "#" + new URLSearchParams({ v: 2, n: S.n, sel: S.sel, at: S.at || "", lab: S.lab, flat: +S.flat, only: +S.only, cols: S.cols.join(",") })) } catch (e) { } }
+const btn = (label, on, act, more = "") => `<button aria-pressed="${on}" data-act="${act}" ${more}>${label}</button>`;
+const signs = (p, q) => by("math").show(p, q);
+
+function sizes() { $("#sizes").innerHTML = [1, 2, 3, 4].map(n => btn(`${n} <b style="margin-left:8px;font-weight:normal">${SIZE[n][0]}</b><span class="d">${3 ** n}${SIZE[n][1] ? ", " + SIZE[n][1] : ""}</span>`, S.n == n, "n:" + n)).join("") }
+function menu() {
+  const n = S.n; let h = `<h2><span>places &nbsp;( )</span><span>${3 ** n}</span></h2>` + btn("all of them", S.sel == "all", "sel:all");
+  for (let k = 0; k <= n; k++) { const p = Array(k).fill(1).concat(Array(n - k).fill(2)), c = places().filter(x => left(x) == k).length; h += btn(`<span>${signs(p)}</span><span>${PARTS[n][k]}</span><span class="n d">${c}</span>`, S.sel == "p" + k, "sel:p" + k) }
+  $("#places").innerHTML = h + `<p class="note">a <span class="s2">0</span> is open, it runs from <span class="s1">−</span> to <span class="s3">+</span>. so with no 0 it is a corner, with one an edge, and so on up to the whole.${n == 3 ? " the three floors, from below, are the ones, the tens and the hundreds." : n == 4 ? " three cubes in each other: the 27 letters with <span class=s1>a</span> inside, with <span class=s2>i</span> between, with <span class=s3>u</span> outside." : ""}</p>`;
+  const w = moves(), who = S.only && S.at, total = Object.keys(w).reduce((t, k) => t + waysNow(k).length, 0);
+  h = `<h2><span>ways between them &nbsp;{ }</span><span>${total.toLocaleString("en")}</span></h2><table><tr><th></th><th class="over" colspan="${n + 1}">of these go over</th></tr><tr><th>signs change</th>${[...Array(n + 1).keys()].map(o => `<th>${o}</th>`).join("")}</tr>`;
+  for (let m = 1; m <= n; m++) h += `<tr><th>${m}</th>${[...Array(n + 1).keys()].map(o => o > m ? "<td></td>" : `<td>${btn(waysNow("" + m + o).length, S.sel == "w" + m + o, "sel:w" + m + o)}</td>`).join("")}</tr>`;
+  h += `</table><p class="note">a step is from an end to the 0, or from the 0 to an end. over is from − to +, through the middle.</p>`;
+  h += `<p style="margin:10px 0 0">${S.at ? btn(`only the ones of ${name(at())}`, S.only, "only") : `<button disabled class="d">only the ones of ..</button>`}</p>`;
+  if (n == 3) h += `<h2 style="margin-top:26px"><span>two letters that make it</span><span>729</span></h2>` + (!S.at ? `<button disabled class="d">..</button>` : btn(`${name(at())}<span class="d" style="margin-left:14px">${made(at()).length} pairs</span>`, S.sel == "made", "sel:made")) + `<p class="note">one letter done after the other is always one letter again.</p>`;
+  $("#ways").innerHTML = h;
+}
+const name = p => p.length > 2 ? `<bdi class="paleo">${OLD(letter(p))}</bdi>${p[3] ? `<span class="s${p[3]}">${vowel(p)}</span>` : ""}` : signs(p);
+function card() {
+  let p = V.hot || at() || V.last; if (!p || p.length != S.n) p = places()[0]; V.last = p;
+  const big = p.length > 2 ? `<div class="big"><bdi class="paleo">${OLD(letter(p))}</bdi><bdi class="heb">${HEB[letter(p)]}</bdi></div><div class="name">${NAME[letter(p)]}${p[3] ? `<span class="s${p[3]}">${vowel(p)}</span>` : ""}</div>` : `<div class="big few">${signs(p)}</div>`; let svg = "";
+  if (p.length > 2) { const x = i => 22 + 48 * i; svg = `<svg viewBox="0 0 140 86" role="img" aria-label="where the three vowels lead">` + [0, 1, 2].map(i => `<line x1="${x(i)}" y1="20" x2="${x(p[i] - 1)}" y2="66" stroke="var(--${["one", "two", "three"][p[i] - 1]})" stroke-width="${!p[3] || p[3] == i + 1 ? 3 : 1}" opacity="${!p[3] || p[3] == i + 1 ? 1 : .35}"/>`).join("") + [0, 1, 2].map(i => `<text x="${x(i)}" y="13" text-anchor="middle" font-size="15" fill="var(--dim)">${"−0+"[i]}</text><text x="${x(i)}" y="82" text-anchor="middle" font-size="15" fill="var(--${["one", "two", "three"][i]})">${"−0+"[i]}</text>`).join("") + "</svg>" }
+  // the same lines at the same place for every letter, an empty one gets a dash. so nothing moves when the mouse does
+  const c = corners(p), LONG = ' class="wide"', long = w => ["yetzirah", "moon house", "particle"].includes(w.id) || (w.id == "chinese" && S.n == 4), row = (k, v, t = "", wide = "") => `<dt${wide}>${k}</dt><dd${wide} title="${t}">${v || '<span class="d">–</span>'}</dd>`, line = w => row(w.id, w.show ? w.show(p, null, true) : text(w, p), text(w, p), long(w) ? LONG : ""), has = WRITE.filter(w => w.id != "hebrew" && places().some(q => text(w, q)));
+  const some = l => l.map(q => `<span class="one">${name(q)}</span>`).join(""), beside = places().filter(q => change(p, q) == "10"), rows = has.filter(w => !long(w)).map(line); if (S.n == 3) rows.push(row("made by", made(p).length + " pairs")); if (rows.length % 2) rows.push("<dt></dt><dd></dd>");
+  if (S.n > 1) rows.push(row("between", c.length == 1 ? "" : c.length < 9 ? some(c) : `all ${c.length} corners`, "", LONG)); rows.push(row("a step away", some(beside), "", LONG), ...has.filter(long).map(line));
+  $("#card").innerHTML = `<div>${big}${svg}</div><dl>${rows.join("")}</dl>`;
+}
+const can = w => pairs() ? !w.alone && places().some(p => text(w, p)) : places().some(p => text(w, p));
+const colsNow = () => WRITE.filter(w => S.cols.includes(w.id) && can(w));
+const cell = (w, x) => { if (!pairs()) return show(w, x); const [a, b] = x; if (w.id == "june" && S.sel != "made") return june(a, b); const A = show(w, a, S.sel == "made" ? null : b), B = show(w, b, S.sel == "made" ? null : a); return w.id == "math" && S.sel != "made" ? `{${A},${B}}` : A == B && w.id == "geometry" ? A : `${A}${S.sel == "made" ? "  " : `<span class="d"> – </span>`}${B}` };
+const flatText = (w, x) => { if (!pairs()) return text(w, x); const [a, b] = x; return w.id == "june" ? june(a, b) : w.id == "math" ? `{${text(w, a)},${text(w, b)}}` : text(w, a) + (S.sel == "made" ? "  " : " - ") + text(w, b) };
+function title() {
+  const n = S.n, k = +S.sel[1], c = items().length; if (S.sel == "all") return `all ${3 ** n} places`;
+  if (S.sel == "made") return S.at ? `${c} pairs of letters that make ${name(at())}` : "pick a letter"; if (S.sel[0] == "p") { let f = 1; for (let i = 0; i < k; i++) f = f * (n - i) / (i + 1); return `${c} ${PARTS[n][k]} <span class="d">&nbsp; ${k} of ${n} signs at an end &nbsp; C(${n},${k})·2${"⁰¹²³⁴"[k]} = ${f}·${2 ** k}</span>` }
+  const o = +S.sel[2], s = k - o; return `${c.toLocaleString("en")} ways <span class="d">&nbsp; ${[s && `${s} step${s > 1 ? "s" : ""}`, o && `${o} over`].filter(Boolean).join(", ")}${S.only && S.at ? ", from " + name(at()) : ""}</span>`;
+}
+function list() {
+  $("#head").innerHTML = `<span>${title()}</span>` + btn("copy as text", false, "copy"); $("#cols").innerHTML = WRITE.filter(can).map(w => btn(w.id, S.cols.includes(w.id), "col:" + w.id)).join("");
+  const C = colsNow(); $("#list").innerHTML = `<table><thead><tr>${C.map(w => `<th>${w.id}</th>`).join("")}</tr></thead><tbody>${items().map((x, i) => { const k = pairs() ? key(x[0]) + "-" + key(x[1]) : key(x); return `<tr data-k="${k}" class="${k == S.at ? "at" : k == S.way ? "at" : ""}">${C.map(w => `<td>${cell(w, x)}</td>`).join("")}</tr>` }).join("")}</tbody></table>`;
+}
+function asText() { const C = colsNow(), R = [C.map(w => w.id), ...items().map(x => C.map(w => flatText(w, x)))], W = C.map((_, i) => Math.max(...R.map(r => [...r[i]].length))); return R.map(r => r.map((t, i) => t + " ".repeat(W[i] - [...t].length)).join("   ").trimEnd()).join("\n") }
+function view() {
+  $("#view").innerHTML = btn("solid", !S.flat, "flat:0") + btn("flat", S.flat, "flat:1") + (S.n == 4 ? btn("turn it", S.turn, "turn") : "") + `<label class="d" style="margin-left:auto">written in <select id="lab">${WRITE.filter(w => places().some(p => text(w, p)) && w.id != "its name").map(w => `<option ${w.id == S.lab ? "selected" : ""}>${w.id}</option>`).join("")}</select></label>`;
+}
+function books() {
+  const row = (n, t) => `<div class="${S.n == n ? "on" : ""}">${S.n == n ? t : `<span>${t}</span>`}</div>`;
+  $("#books").innerHTML = `<h2>what the books call it</h2><pre>` + row(1, "3        2 ends and the whole                                       a line        1 number, ℝ") + row(2, "9        4 corners, 4 sides, the whole                              a square      2 numbers, ℂ") + row(3, "27       8 corners, 12 edges, 6 faces, the whole                    a cube        3, and that is not in the tower") + row(4, "81       16 corners, 32 edges, 24 squares, 8 cubes, the whole       a tesseract   4 numbers, ℍ, the quaternions") + `</pre><dl>` + [
+    ["hypercube", "the family name, for any number of signs. with four it is the tesseract, and 3 3 3 .. are always all of its parts, each one once. in physics it is three directions of space and one of time. hamilton, who found the quaternions, called them time plus space"],
+    ["the tower", "numbers with 1, 2, 4 and 8 parts, each is two of the one before (cayley and dickson). a letter alone, 27, is not in it, with its vowel it is. in physics each of the last three goes with a force: 2 with electricity and light (u1), 4 with the weak force (su2), 8 with the strong one (su3). whether that is the reason for them, nobody knows"],
+    ["su2", "all ways to turn a thing that is not home after one round, only after two. an electron is such a thing, that is its spin. the same kind of turning, only not in space, is the weak force: it makes a proton out of a neutron, and without it the sun would not burn. of our 81, the 8 cubes and the 16 corners are 24 such turns"],
+    ["hopf", "the picture of that. over every direction on a ball stands a small circle, and no two of them touch. of an electron one can measure the direction, but never where it is on its circle. those 24 lie on 6 circles, 4 on each"],
+    ["fiber bundle", "a floor, and over every place on it the same small thing. ours: 27 letters, and over each one its 3 vowels. in physics every force is one. how the small thing stands at one place says nothing, only how it turns on the way to the next place, and that turning is the force. so everything is relative"],
+    ["su3", "the strong force. a quark comes in one of three colours, and this is all ways to turn the three into each other: 3 x 3 less 1 is 8, the gluons. three quarks side by side can be coloured in 27 ways, and only one mixture of those can stand alone. it is made of exactly six letters, the ones where all three signs differ: vav, ayin and resh with a plus, het, lamed and tav with a minus"],
+  ].map(([a, b]) => `<dt>${a}</dt><dd>${b}</dd>`).join("") + `</dl><h2>the 16 corners of the tesseract, in physics: what all matter is made of</h2><p class="long">each corner is four times yes or no, + is yes. the letter: is it red, is it green, is it blue? the vowel: is it up? that is all it takes. the charge can be read off: 1 for a + on the vowel, less a third for every + in the letter.</p><table class="fam"><tr><th></th><th></th><th>with <span class="s1">a</span></th><th></th><th>with <span class="s3">u</span></th><th></th><th></th></tr>${[["111"], ["311", "131", "113"], ["133", "313", "331"], ["333"]].map(g => { const q = both(of(g[0])); return `<tr><td>${g.map(k => `<span class="one">${name(of(k))}</span>`).join("")}</td><td>${signs(of(g[0]))}</td>${q.map(x => `<td>${x.name}</td><td class="d">${charge(x.third)}</td>`).join("")}<td class="d">${g.length > 1 ? "each in three colours" : g[0] == "111" ? "no colour at all" : "all three colours, so white"}</td></tr>` }).join("")}</table><p class="long">the weak force changes the vowel: electron and neutrino, down and up. when a neutron becomes a proton, one a has become a u. the strong force trades the signs inside the letter. in alef and tsade all three are alike, there is nothing to trade, so an electron does not feel it. and the very first corner, alef with a, four times no, feels none of the three forces. nobody has ever seen it.</p><p>${btn("show them", false, "family")}</p><p class="note">from the books on so(10), baez and huerta 2009. that the charges fit is certain, why is not. there are two heavier copies of the same 16. which sign is red and which end is yes was picked.</p><p class="note">1 2 3 4 how many signs &nbsp; f flat or solid &nbsp; t turn &nbsp; j k down and up the list &nbsp; esc none &nbsp; drag the picture to look around. * a letter at the end of a word. gematria, and which place a letter has: the usual hebrew row. base 10 and base 2: which one in that row, alef is the first. greek: what became of the letter, and its number there. moon house: by its number only. a i u: a guess for the three vowels. word: his table of july. there + was to, so its signs are the other way round.</p>`;
+}
+function draw() { need = true }
+let need = true, was = performance.now();
+const cv = $("#pic"), cx = cv.getContext("2d"), RM = matchMedia("(prefers-reduced-motion: reduce)").matches; let W = 0, H = 0, spots = [];
+const seen = t => { const c = document.createElement("canvas"); c.width = c.height = 24; const x = c.getContext("2d", { willReadFrequently: true }); x.font = '18px "Noto Sans CJK TC","Noto Sans CJK SC","Noto Sans CJK HK",sans-serif'; x.fillText(t, 2, 18); return x.getImageData(0, 0, 24, 24).data.join() };
+document.fonts.load('18px "Noto Sans CJK TC"', "中廓").finally(() => document.documentElement.classList.toggle("nohan", seen("中") == seen("廓")));
+const css = getComputedStyle(document.documentElement), C = Object.fromEntries(["bg", "ink", "dim", "faint", "pick", "one", "two", "three"].map(k => [k, css.getPropertyValue("--" + k).trim()])), tint = s => [C.one, C.two, C.three][s - 1];
+function fit() { const r = cv.getBoundingClientRect(), d = devicePixelRatio || 1; W = r.width; H = r.height; cv.width = W * d; cv.height = H * d; cx.setTransform(d, 0, 0, d, 0, 0); draw() }
+function solid(p) {
+  const v = p.map(s => s - 2), n = p.length; let x = n == 1 ? v[0] : v[1], y = n == 1 ? 0 : v[0], z = v[2] || 0, k = 1;
+  if (n == 4) { let w = v[3]; const c = Math.cos(V.fold), s = Math.sin(V.fold), x2 = x * c - w * s; w = x * s + w * c; x = x2; k = 1.45 / (2.5 - w) * (2.5 - Math.abs(c) - Math.abs(s)) / 1.5 } x *= k; y *= k; z *= k;
+  if (n > 2) { const a = Math.cos(V.yaw), b = Math.sin(V.yaw), c = Math.cos(V.pitch), d = Math.sin(V.pitch);[x, z] = [x * a + z * b, z * a - x * b];[y, z] = [y * c - z * d, z * c + y * d] }
+  const f = n > 2 ? 5.2 / (5.2 - z) : 1, u = Math.min(W, H) * (n == 4 ? .285 : n == 3 ? .27 : .33); return [W / 2 + x * f * u, H * (n > 2 ? .475 : .5) - y * f * u, z];
+}
+function flat(p) {
+  const n = p.length, h = Math.floor(n / 2), pos = q => q.reduce((t, s, i) => t + (s - 1) * 3 ** (q.length - 1 - i) + (q.length == 2 && i == 0 ? (s - 1) * .45 : 0), 0), r = pos(p.slice(0, h)), c = pos(p.slice(h)), size = k => 3 ** k - 1 + (k == 2 ? .9 : 0);
+  const cw = Math.min(n < 3 ? 130 : 92, (W - 60) / (size(n - h) + 1)), ch = Math.min(n < 3 ? 100 : 64, (H - 40) / (size(h) + 1)); return [W / 2 + (c - size(n - h) / 2) * cw, H / 2 + (r - size(h) / 2) * ch, 0, cw, ch];
+}
+const spot = p => { const a = solid(p), b = flat(p), t = V.mix; return [a[0] + (b[0] - a[0]) * t, a[1] + (b[1] - a[1]) * t, a[2] * (1 - t), b[3], b[4]] };
+function line(a, b, color, width, alpha) { cx.globalAlpha = alpha; cx.strokeStyle = color; cx.lineWidth = width; cx.beginPath(); cx.moveTo(a[0], a[1]); const m = V.mix * .16; cx.quadraticCurveTo((a[0] + b[0]) / 2 + (b[1] - a[1]) * m, (a[1] + b[1]) / 2 - (b[0] - a[0]) * m, b[0], b[1]); cx.stroke(); cx.globalAlpha = 1 }
+function part(p, strong) { const c = corners(p); if (V.mix > .5) { if (strong && c.length > 1) c.map(spot).forEach(s => { cx.globalAlpha = .9; cx.strokeStyle = C.ink; cx.lineWidth = 1.4; cx.beginPath(); cx.roundRect(s[0] - s[3] / 2 + 3, s[1] - s[4] / 2 + 3, s[3] - 6, s[4] - 6, 5); cx.stroke(); cx.globalAlpha = 1 }); return } c.forEach((a, i) => c.slice(i + 1).forEach(b => { if (change(a, b) == "11") line(spot(a), spot(b), C.ink, strong ? 2.4 : 1.4, strong ? .95 : .5) })); if (c.length == 4) { const q = [c[0], c[1], c[3], c[2]].map(spot); cx.globalAlpha = .1; cx.fillStyle = C.ink; cx.beginPath(); q.forEach((s, i) => i ? cx.lineTo(s[0], s[1]) : cx.moveTo(s[0], s[1])); cx.fill(); cx.globalAlpha = 1 } }
+const PAINT = { "": "#fff", red: "#FF6B6B", green: "#63D67E", blue: "#6FA8FF", "anti red": "#5FE0E0", "anti green": "#E58BE5", "anti blue": "#F0E05A" };
+const FONT = { hebrew: '"Noto Sans Phoenician",', greek: "" };
+function label(p, s, on, big) {
+  const n = p.length, m = V.mix, x = s[0], y = s[1]; cx.globalAlpha = on ? 1 : .32;
+  if (S.lab == "chinese") { const k = (n == 4 ? .95 : 1.4) * (big ? 1.25 : 1) + (n == 4 ? .35 : 0) * m, w = 20 * k, b = 2.3 * k, h = n * 2 * b - b, top = y - h / 2; if (m < .5 && !big) { cx.fillStyle = C.bg; cx.fillRect(x - w / 2 - 3, top - 3, w + 6, h + 6) } p.forEach((q, i) => BAR[q].forEach(([a, e]) => { cx.fillStyle = tint(q); cx.fillRect(x - w / 2 + a * w, top + i * 2 * b, (e - a) * w, b) })); cx.globalAlpha = 1; return }
+  if (S.lab == "particle" && n > 2) { const l = n == 4 ? [particle(p)] : p.includes(2) ? [] : both(p); if (!l[0]) { cx.globalAlpha = on ? .5 : .2; cx.fillStyle = C.dim; cx.beginPath(); cx.arc(x, y, 2.2, 0, 7); cx.fill(); cx.globalAlpha = 1; return }
+    const size = (n == 4 ? 22 : 21) * (big ? 1.25 : 1), step = size * 1.35; cx.font = `${size}px "DejaVu Sans","Noto Sans",sans-serif`; cx.textAlign = "center"; cx.textBaseline = "middle"; cx.lineJoin = "round"; cx.lineWidth = 5 * (1 - m) + .01; cx.strokeStyle = C.bg; l.forEach((q, i) => { const k = x + (i - (l.length - 1) / 2) * step; cx.strokeText(q.sym, k, y); cx.fillStyle = PAINT[q.colour]; cx.fillText(q.sym, k, y) }); cx.globalAlpha = 1; return }
+  let t = S.lab == "hebrew" ? (n > 2 ? OLD(letter(p)) : "") : text(by(S.lab), p); if (S.lab == "greek") t = t.split(" ")[0]; const plain = !t || S.lab == "math"; if (!t) t = text(by("math"), p);
+  const glyph = !plain && S.lab in FONT; let size = (glyph ? (n == 4 ? 17 : 26) : n == 4 ? 12 : n == 3 ? 14 : 19) * (big ? 1.45 : 1) * (1 - m) + (glyph ? (n == 4 ? 21 : 26) : n == 4 ? 13 : n == 3 ? 15 : 21) * m; const font = () => cx.font = `${size.toFixed(1)}px ${glyph ? FONT[S.lab] : ""}"ComicCodeLigatures Nerd Font",monospace`; font();
+  const wide = cx.measureText(t).width, room = s[3] - 14; if (m > .5 && wide > room) { size *= room / wide; font() } cx.textBaseline = "middle"; cx.lineJoin = "round"; cx.lineWidth = 4 * (1 - m) + .01; cx.strokeStyle = C.bg;
+  if (plain) { const cw = cx.measureText("0").width; let k = x - cw * [...t].length / 2; cx.textAlign = "left"; for (const h of t) { cx.strokeText(h, k, y); cx.fillStyle = "−0+".includes(h) ? tint("−0+".indexOf(h) + 1) : C.dim; cx.fillText(h, k, y); k += cw } }
+  else { cx.textAlign = "center"; cx.strokeText(t, x, y); cx.fillStyle = big ? "#fff" : tint(p[n - 1]); cx.fillText(t, x, y) } cx.globalAlpha = 1;
+}
+function paint() {
+  cx.clearRect(0, 0, W, H); const P = places(), A = at(), n = S.n, hot = V.hot && key(V.hot), sel = pairs() ? null : new Set(items().map(key)), solidness = 1 - V.mix; spots = P.map(p => [p, spot(p)]);
+  if (V.mix > .02) spots.forEach(([p, s]) => { cx.globalAlpha = V.mix * (sel && S.sel != "all" && sel.has(key(p)) ? .5 : .16); cx.fillStyle = C.pick; const w = s[3] - 5, h = s[4] - 5; cx.beginPath(); cx.roundRect(s[0] - w / 2, s[1] - h / 2, w, h, 6); cx.fill(); cx.globalAlpha = 1 });
+  if (solidness > .02) { const E = n > 1 ? corners(Array(n - 1).fill(2)) : [[]]; for (const v of [1, 2, 3]) E.forEach((a, i) => E.slice(i + 1).forEach(b => { if (change(a, b) == "11") line(spot([...a, v]), spot([...b, v]), tint(v), 1.2, (v == 2 ? .22 : .42) * solidness) })); E.forEach(a => line(spot([...a, 1]), spot([...a, 3]), C.dim, 1.2, .4 * solidness)) }
+  if (S.sel[0] == "p" && n - +S.sel[1] == 1) items().forEach(p => part(p, false));
+  if (pairs() && S.sel != "made") { const l = items(), a = Math.min(.75, Math.max(.07, 26 / l.length)); l.forEach(([x, y]) => line(spot(x), spot(y), C.ink, 1.2, S.only ? .7 : a)) }
+  if (A) part(A, true); if (V.hot) part(V.hot, true); const hw = V.hotway || (S.way && S.way.split("-").map(of)); if (hw) line(spot(hw[0]), spot(hw[1]), "#fff", 3, 1);
+  const lit = new Set([hot, S.at, ...(hw ? hw.map(key) : [])]), full = n < 4 || V.mix > .5 || ["hebrew", "greek", "chinese", "particle"].includes(S.lab);
+  [...spots].sort((a, b) => a[1][2] - b[1][2]).forEach(([p, s]) => { const k = key(p), on = lit.has(k) || !sel || sel.has(k), big = lit.has(k); if (big) { cx.globalAlpha = .9; cx.fillStyle = "#251C40"; cx.strokeStyle = C.pick; cx.lineWidth = 2; cx.beginPath(); if (V.mix > .5) cx.roundRect(s[0] - s[3] / 2 + 2, s[1] - s[4] / 2 + 2, s[3] - 4, s[4] - 4, 6); else cx.arc(s[0], s[1], full ? 22 : 7, 0, 7); cx.fill(); cx.stroke(); cx.globalAlpha = 1 } if (full || big) label(p, s, on, big && V.mix < .5); else { cx.globalAlpha = on ? .95 : .25; cx.fillStyle = tint(p[n - 1]); cx.beginPath(); cx.arc(s[0], s[1], 3.6, 0, 7); cx.fill(); cx.globalAlpha = 1 } });
+}
+function tick(now) { const dt = Math.min(60, now - was); was = now; const goal = S.flat ? 1 : 0; if (V.mix != goal) { V.mix = RM ? goal : goal > V.mix ? Math.min(1, V.mix + dt / 420) : Math.max(0, V.mix - dt / 420); need = true } if (S.turn && S.n == 4 && !S.flat) { V.fold += dt * .00042; V.yaw += dt * .00006; need = true } if (need) { need = false; paint() } requestAnimationFrame(tick) }
+
+function redo() { sizes(); menu(); view(); card(); list(); books(); keep(); draw() }
+function size(n) { if (S.n == n) return; const a = at(); S.n = n; S.way = null; V.hot = null; S.at = !a ? null : n < a.length ? key(a.slice(0, n)) : key(a.concat(Array(n - a.length).fill(1))); if (S.sel != "all") S.sel = "all"; S.only = false; if (n == 4) { V.yaw = -.42; V.pitch = .3 } else { V.yaw = -.52; V.pitch = .36 } redo() }
+function pick(k) { S.at = k; S.way = null; if (!k) { S.only = false; if (S.sel == "made") S.sel = "all" } menu(); card(); S.only || S.sel == "made" ? list() : mark(); keep(); draw(); reach() }
+function mark() { document.querySelectorAll("#list tr[data-k]").forEach(r => r.classList.toggle("at", r.dataset.k == S.at || r.dataset.k == S.way)) }
+function reach() { const r = $("#list tr.at"), l = $("#list"); if (!r) return; const a = r.offsetTop - 34, b = r.offsetTop + r.offsetHeight; if (a < l.scrollTop) l.scrollTop = a; else if (b > l.scrollTop + l.clientHeight) l.scrollTop = b - l.clientHeight }
+document.addEventListener("click", async e => {
+  const b = e.target.closest("[data-act]"); if (b) { const [a, v] = b.dataset.act.split(/:(.*)/);
+    if (a == "n") size(+v); else if (a == "sel") { S.sel = S.sel == v ? "all" : v; S.way = null; menu(); list(); keep(); draw() } else if (a == "only") { S.only = !S.only; menu(); list(); keep(); draw() } else if (a == "col") { S.cols = S.cols.includes(v) ? S.cols.filter(x => x != v) : [...S.cols, v]; list(); keep() } else if (a == "flat") { S.flat = v == 1; view(); keep(); draw() } else if (a == "turn") { S.turn = !S.turn; view(); draw() } else if (a == "family") { S.n = 4; S.sel = "p4"; S.at = "3331"; S.way = null; S.only = false; S.flat = false; S.lab = "particle"; S.cols = ["hebrew", "particle", "charge", "math", "chinese"]; V.yaw = -.42; V.pitch = .3; V.hot = null; redo(); scrollTo({ top: 0, behavior: RM ? "auto" : "smooth" }) }
+    else if (a == "copy") { const t = asText(); let ok = false; try { await navigator.clipboard.writeText(t); ok = true } catch (x) { const f = document.createElement("textarea"); f.value = t; document.body.append(f); f.select(); ok = document.execCommand("copy"); f.remove() } b.textContent = ok ? "copied" : "could not copy"; setTimeout(() => b.textContent = "copy as text", 1200) } return }
+  const r = e.target.closest("#list tr[data-k]"); if (r) { const k = r.dataset.k; if (k.includes("-")) { S.way = S.way == k ? null : k; mark(); draw() } else pick(k == S.at ? null : k) }
+});
+document.addEventListener("change", e => { if (e.target.id == "lab") { S.lab = e.target.value; keep(); draw() } });
+$("#list").addEventListener("mouseover", e => { const r = e.target.closest("tr[data-k]"), k = r && r.dataset.k; V.hotway = k && k.includes("-") ? k.split("-").map(of) : null; V.hot = k && !k.includes("-") ? of(k) : null; if (!V.hotway) card(); draw() });
+$("#list").addEventListener("mouseleave", () => { V.hot = V.hotway = null; card(); draw() });
+const near = e => { const r = cv.getBoundingClientRect(), x = e.clientX - r.left, y = e.clientY - r.top; let best = null, d = V.mix > .5 ? 40 : 18; for (const [p, s] of spots) { const q = Math.hypot(s[0] - x, s[1] - y) - s[2] * .5; if (q < d) { d = q; best = p } } return best };
+cv.addEventListener("pointerdown", e => { V.drag = { x: e.clientX, y: e.clientY, yaw: V.yaw, pitch: V.pitch, far: 0 }; cv.setPointerCapture(e.pointerId) });
+cv.addEventListener("pointermove", e => { if (V.drag) { const dx = e.clientX - V.drag.x, dy = e.clientY - V.drag.y; V.drag.far = Math.max(V.drag.far, Math.hypot(dx, dy)); if (V.drag.far > 4) { V.yaw = V.drag.yaw + dx * .008; V.pitch = Math.max(-1.5, Math.min(1.5, V.drag.pitch + dy * .008)); draw() } return } const p = near(e), k = p && key(p); if (k != (V.hot && key(V.hot))) { V.hot = p; cv.classList.toggle("on", !!p); card(); draw() } });
+cv.addEventListener("pointerup", e => { const d = V.drag; V.drag = null; if (d && d.far <= 4) { const p = near(e); pick(p ? (key(p) == S.at ? null : key(p)) : null) } });
+cv.addEventListener("pointerleave", () => { if (!V.drag && V.hot) { V.hot = null; card(); draw() } });
+document.addEventListener("keydown", e => { if (e.ctrlKey || e.metaKey || e.altKey || e.target.tagName == "SELECT") return; const k = e.key; if ("1234".includes(k)) size(+k); else if (k == "f") { S.flat = !S.flat; view(); keep(); draw() } else if (k == "t" && S.n == 4) { S.turn = !S.turn; view(); draw() } else if (k == "Escape") pick(null); else if (k == "j" || k == "k") { const l = items(); if (!l.length) return; const ks = l.map(x => pairs() ? key(x[0]) + "-" + key(x[1]) : key(x)), i = ks.indexOf(pairs() ? S.way : S.at), j = i < 0 ? 0 : (i + (k == "j" ? 1 : ks.length - 1)) % ks.length; if (pairs()) { S.way = ks[j]; mark(); draw(); reach() } else pick(ks[j]) } else return; e.preventDefault() });
+addEventListener("resize", fit); new ResizeObserver(fit).observe(cv); redo(); fit(); document.fonts?.load('20px "Noto Sans Phoenician"', "𐤀").then(draw); requestAnimationFrame(tick);
+</script>
+</html>
